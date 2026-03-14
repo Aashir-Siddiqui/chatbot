@@ -1,0 +1,36 @@
+# ── Environment variables ────────────────────────────────────────
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+
+# ── Backend (Python) ─────────────────────────────────────────────
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+backend/venv/
+backend/.venv/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+
+# ── Frontend (Next.js) ───────────────────────────────────────────
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.cache/
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+frontend/.env*.local
+frontend/eslint.congfig.mjs
+
+# ── OS files ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db

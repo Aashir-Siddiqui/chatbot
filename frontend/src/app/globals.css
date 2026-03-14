@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* ── Color tokens ───────────────────────────────────────────── */
+:root {
+  --color-bg: #111214;
+  --color-surface: #1c1d20;
+  --color-surface-2: #25262b;
+  --color-border: #2e3035;
+  --color-border-hover: #3d3f47;
+
+  --color-text: #e8e9eb;
+  --color-text-muted: #7c7f8a;
+  --color-text-faint: #44464f;
+
+  --color-accent: #4f8ef7;
+  --color-accent-hover: #3a7af5;
+  --color-accent-dim: rgba(79, 142, 247, 0.12);
+
+  --color-error: #f87171;
+  --color-error-bg: rgba(248, 113, 113, 0.08);
+}
+
+/* ── Reset ──────────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── Scrollbar ──────────────────────────────────────────────── */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-surface-2) transparent;
+}
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-surface-2);
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-hover);
+}
